@@ -17,3 +17,6 @@ css/tailwind.entry.css
 
 # Posts in progress
 content/writing/203?-01-01-*
+
+# Playwright MCP snapshots and logs
+.playwright-mcp/
