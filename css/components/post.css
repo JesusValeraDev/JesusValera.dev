@@ -187,14 +187,13 @@
     width: auto;
     height: auto;
     max-width: 100%;
-    max-height: 420px;
     margin: 0 auto 0.75rem;
     border: 1px solid var(--ui-line);
   }
   /* Same box as above, computed from the size page.html passes, so nothing shifts when it loads */
   .prose[data-cover] > p:first-child > img,
   .prose[data-cover] > img:first-child {
-    width: min(100%, var(--cover-w), calc(420px * var(--cover-ratio)));
+    width: min(100%, var(--cover-w));
     aspect-ratio: var(--cover-ratio);
   }
   /* Asides and notes: accent bar, light tint, even padding */
